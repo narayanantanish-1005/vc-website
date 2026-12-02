@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DREAM ONE — Tamil Nadu's all-in-one residential real estate, legal plot verification, home loan desk, Sudar AI site intelligence, and turnkey construction platform." />
+  <title>DREAM ONE | Your Dream Home — Tamil Nadu Proptech</title>
+
+  <!-- Google Fonts matching example folder (DM Sans + Cormorant Garamond + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-hero" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       FIXED LEFT SIDEBAR (Exact Signature Shell from example folder)
+       ===================================================================== -->
+  <aside class="status-bar" id="status-sidebar" aria-label="Platform journey navigation">
+    <div class="status-watermark" aria-hidden="true">
+      <span>C</span>
+      <span>O</span>
+      <span>M</span>
+      <span>E</span>
+      <span>S</span>
+      <span>T</span>
+      <span>R</span>
+      <span>U</span>
+      <span>E</span>
+    </div>
+
+    <button type="button" class="profile-badge" id="open-auth-profile-btn" aria-label="Open member profile or sign in">
+      <span class="profile-logo" id="sidebar-avatar-initials" aria-hidden="true">DO</span>
+      <span>
+        <strong id="sidebar-user-name">Profile</strong>
+        <small id="sidebar-user-role">Welcome home • TN</small>
+      </span>
+    </button>
+
+    <nav class="status-nav" id="status-nav" aria-label="Your home journey">
+      <a class="status-link is-active" href="#home" data-nav-target="home">
+        <span aria-hidden="true">&#8962;</span> Home
+      </a>
+      <a class="status-link" href="#properties" data-nav-target="properties">
+        <span aria-hidden="true">&#9830;</span> Verified Plots
+      </a>
+      <a class="status-link" href="#finance" data-nav-target="finance">
+        <span aria-hidden="true">&#8377;</span> Home Loan &amp; Plans
+      </a>
+      <a class="status-link" href="#build" data-nav-target="build">
+        <span aria-hidden="true">&#9826;</span> Verified Builders
+      </a>
+      <a class="status-link" href="#site-status" data-nav-target="site-status">
+        <span aria-hidden="true">&#9673;</span> Current Home Status
+      </a>
+      <a class="status-link" href="#sudar-ai" data-nav-target="sudar-ai">
+        <span aria-hidden="true">&#9889;</span> Sudar AI &amp; Audit
+      </a>
+      <a class="status-link" href="#why-choose-us" data-nav-target="why-choose-us">
+        <span aria-hidden="true">&#9733;</span> 20 Reasons &amp; Reviews
+      </a>
+    </nav>
+
+    <button type="button" class="logout" id="sidebar-auth-trigger">
+      <span aria-hidden="true">&#8592;</span> <em id="sidebar-auth-label">Sign In / Account</em>
+    </button>
+  </aside>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div class="sidebar-backdrop hidden" id="sidebar-backdrop"></div>
+
+  <!-- =====================================================================
+       MAIN VIEWPORT WITH AMBIENT LOOPING VIDEO BACKGROUND
+       ===================================================================== -->
+  <main class="hero" id="main-hero">
+    <!-- Ambient Background Video from example/bg video -->
+    <div class="video-shell" aria-hidden="true">
+      <video class="hero-video" id="ambient-bg-video" autoplay muted loop playsinline>
+        <source id="ambient-video-source" src="example/bg%20video/intro-background.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="orbital-ring" aria-hidden="true"></div>
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="nav" id="top-nav" aria-label="Main navigation">
+      <div class="nav-left-group">
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburger-btn"
+          aria-label="Toggle navigation sidebar"
+          aria-expanded="false"
+          aria-controls="status-sidebar"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a class="brand" href="#home" aria-label="Dream One home">
+          DREAM <span>ONE</span>
+          <small class="brand-region">TAMIL NADU</small>
+        </a>
+      </div>
+
+      <div class="top-quick-links" aria-label="Core Modules">
+        <a href="#properties" class="top-pill-link">Properties</a>
+        <a href="#finance" class="top-pill-link">Finance</a>
+        <a href="#build" class="top-pill-link">Build</a>
+        <a href="#sudar-ai" class="top-pill-link">Sudar AI</a>
+      </div>
+
+      <div class="account-actions">
+        <button type="button" class="button button-accent" data-open-consultation>
+          Book Free Consultation
+        </button>
+        <button type="button" class="button button-ghost desktop-auth-btn" data-open-auth="login">
+          Login
+        </button>
+        <button type="button" class="button button-solid desktop-auth-btn" data-open-auth="signup">
+          Create an account
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================================================================
+         HERO INTRO SECTION (Matches example/htmlpages/intro.html)
+         =================================================================== -->
+    <section class="intro content-section" id="home" data-video-bg="intro">
+      <div class="eyebrow-row">
+        <p class="eyebrow">A clearer way home • Chennai &amp; Tamil Nadu</p>
+        <span class="verified-chip-hero">✓ CMDA • DTCP • TNRERA Verified</span>
+      </div>
+      <h1 class="display-hero-title">Dream One</h1>
+      <p class="tagline">
+        Your dream home in Tamil Nadu is closer — uniting revenue-verified plots, 1-visit bank sanctions from <strong>7.20% p.a.</strong>, and RERA builders with live daily tracking.
+      </p>
+
+      <article class="start-card">
+        <div>
+          <p class="card-label">Your journey starts here</p>
+          <h2>Start building your dream home</h2>
+        </div>
+        <div class="start-card-actions">
+          <button class="button button-start" id="start-button" type="button">
+            Start <span aria-hidden="true">&rarr;</span>
+          </button>
+          <button class="button button-ghost" type="button" data-open-consultation>
+            Free Advisory
+          </button>
+        </div>
+      </article>
+      <p class="start-message" id="start-message" role="status" aria-live="polite"></p>
+
+      <!-- 3 Core Module Glass Cards -->
+      <div class="hero-pillars-row">
+        <a href="#properties" class="glass-pillar-card">
+          <span class="pillar-num">01</span>
+          <div class="pillar-top-line">
+            <h3>DREAM ONE PROPERTIES</h3>
+            <span class="badge-emerald">DREAM ONE Verified</span>
+          </div>
+          <p>Buy CMDA &amp; DTCP plots audited across Patta, 13-Yr EC &amp; FMB sketch — or list your land for verification.</p>
+        </a>
+
+        <a href="#finance" class="glass-pillar-card">
+          <span class="pillar-num">02</span>
+          <div class="pillar-top-line">
+            <h3>DREAM ONE FINANCE</h3>
+            <span class="badge-gold">From 7.20% p.a.</span>
+          </div>
+          <p>Interactive Plot &amp; Composite EMI Calculator, 2026 SBI/BoB/HDFC/ICICI comparison &amp; DigiLocker KYC.</p>
+        </a>
+
+        <a href="#build" class="glass-pillar-card">
+          <span class="pillar-num">03</span>
+          <div class="pillar-top-line">
+            <h3>DREAM ONE BUILD</h3>
+            <span class="badge-glow">From ₹1,950/sq.ft</span>
+          </div>
+          <p>Audited Tamil Nadu builders, past handover records, live site progress % bars &amp; turnkey BOQ quotes.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 1: DREAM ONE PROPERTIES (Buy & Sell Verified Plots)
+         =================================================================== -->
+    <section class="module-block content-section" id="properties" data-video-bg="intro" aria-labelledby="properties-heading">
+      <div class="section-top-bar">
+        <div class="page-heading">
+          <p class="eyebrow">Module 01 • Legal Title &amp; Layout Assurance</p>
+          <h2 id="properties-heading" class="editorial-h2">Dream One Properties</h2>
+          <p class="section-lead">
+            Every Tamil Nadu residential plot undergoes 4-point legal verification: Tamil Nilam Patta/Chitta check, 13-year TNREGINET EC clearance, CMDA/DTCP approval audit, and DGPS FMB stone matching.
+          </p>
+        </div>
+
+        <!-- Mode Toggle -->
+        <div class="mode-toggle" role="tablist" aria-label="Switch between Buy and Sell Land">
+          <button
+            type="button"
+            role="tab"
+            id="tab-buy-land"
+            aria-selected="true"
+            aria-controls="panel-buy-land"
+            class="mode-toggle-btn active"
+            data-property-mode="buy"
+          >
+            <span>&#9830;</span> Buy Verified Land
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-sell-land"
+            aria-selected="false"
+            aria-controls="panel-sell-land"
+            class="mode-toggle-btn"
+            data-property-mode="sell"
+          >
+            <span>&#10010;</span> List Your Land for Verification
+          </button>
+        </div>
+      </div>
+
+      <!-- BUY MODE PANEL -->
+      <div id="panel-buy-land" role="tabpanel" aria-labelledby="tab-buy-land" class="mode-panel">
+        <div class="glass-panel filter-bar-card" aria-label="Filter Verified Plots">
+          <div class="filter-grid">
+            <div class="form-group">
+              <label for="filter-location">Location Corridor</label>
+              <select id="filter-location" class="glass-select">
+                <option value="all">All Tamil Nadu Corridors</option>
+                <option value="OMR - Kelambakkam">OMR - Kelambakkam</option>
+                <option value="Porur">Porur</option>
+                <option value="Tambaram">Tambaram</option>
+                <option value="Avadi">Avadi</option>
+                <option value="Sriperumbudur">Sriperumbudur</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-budget">Budget Range (₹)</label>
+              <select id="filter-budget" class="glass-select">
+                <option value="all">All Budgets</option>
+                <option value="under-30">Under ₹30 Lakhs</option>
+                <option value="30-60">₹30 Lakhs – ₹60 Lakhs</option>
+                <option value="60-100">₹60 Lakhs – ₹1 Crore</option>
+                <option value="above-100">Above ₹1 Crore</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-size">Plot Size (sq.ft)</label>
+              <select id="filter-size" class="glass-select">
+                <option value="all">All Plot Sizes</option>
+                <option value="under-1200">Under 1,200 sq.ft</option>
+                <option value="1200-1800">1,200 – 1,800 sq.ft</option>
+                <option value="above-1800">Above 1,800 sq.ft</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filter-approval">Approval Type</label>
+              <select id="filter-approval" class="glass-select">
+                <option value="all">CMDA &amp; DTCP (All)</option>
+                <option value="CMDA Approved">CMDA Approved</option>
+                <option value="DTCP Approved">DTCP Approved</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-meta-bar">
+            <span class="results-summary" id="plot-results-count">Showing 8 verified plots</span>
+            <button type="button" class="text-action-btn" id="reset-plot-filters">Reset All Filters</button>
+          </div>
+        </div>
+
+        <!-- Plots Grid -->
+        <div class="plots-grid" id="plots-grid" aria-live="polite">
+          <!-- Rendered dynamically via app.js -->
+        </div>
+      </div>
+
+      <!-- SELL MODE PANEL -->
+      <div id="panel-sell-land" role="tabpanel" aria-labelledby="tab-sell-land" class="mode-panel hidden">
+        <div class="sell-grid-layout">
+          <aside class="glass-panel sell-process-panel">
+            <span class="badge-emerald">✓ Zero Upfront Seller Fee</span>
+            <h3 class="serif-card-title">Onboard Your Land for the "DREAM ONE Verified" Seal</h3>
+            <p class="muted-copy">
+              Verified Tamil Nadu plots attract pre-qualified bank loan buyers faster with zero title friction at the Sub-Registrar Office.
+            </p>
+            <ul class="step-timeline-list">
+              <li>
+                <span class="step-idx">01</span>
+                <div>
+                  <strong>Submit Survey Details &amp; Revenue Copies</strong>
+                  <small>Share Survey No., Patta/Chitta, EC, and Parent/Sale Deed.</small>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">02</span>
+                <div>
+                  <strong>48-Hr Legal Advocate Verification</strong>
+                  <small>Tamil Nilam e-Services &amp; 13-Year TNREGINET EC title trace.</small>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">03</span>
+                <div>
+                  <strong>DGPS FMB Boundary Demarcation</strong>
+                  <small>On-ground linear stone measurement matched to official FMB.</small>
+                </div>
+              </li>
+              <li>
+                <span class="step-idx">04</span>
+                <div>
+                  <strong>Published with 80% LTV Bank Readiness</strong>
+                  <small>Direct buyer site visits arranged by our Chennai desk.</small>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="glass-panel sell-form-panel">
+            <div class="card-head-split">
+              <div>
+                <h3 class="serif-card-title">Seller Land Verification Form</h3>
+                <p class="muted-copy">Mandatory fields are marked with <span class="req">*</span></p>
+              </div>
+              <span class="badge-glow">48-Hr Audit SLA</span>
+            </div>
+
+            <form id="seller-onboarding-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="seller-name">Owner Full Name <span class="req">*</span></label>
+                  <input type="text" id="seller-name" class="glass-input" placeholder="e.g., Karthikeyan Sundaram" required />
+                  <span class="field-error" id="err-seller-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="seller-phone">Phone Number (+91) <span class="req">*</span></label>
+                  <input type="tel" id="seller-phone" class="glass-input" placeholder="e.g., 98401 23456" maxlength="10" required />
+                  <span class="field-error" id="err-seller-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="seller-location">Land Location / Village &amp; Taluk <span class="req">*</span></label>
+                  <input type="text" id="seller-location" class="glass-input" placeholder="e.g., Kelambakkam, Chengalpattu" required />
+                  <span class="field-error" id="err-seller-location"></span>
+                </div>
+                <div class="form-group">
+                  <label for="seller-survey">Survey / Sub-Division Number <span class="req">*</span></label>
+                  <input type="text" id="seller-survey" class="glass-input" placeholder="e.g., S.No. 214/3B2" required />
+                  <span class="field-error" id="err-seller-survey"></span>
+                </div>
+              </div>
+
+              <div class="form-row-3">
+                <div class="form-group">
+                  <label for="seller-area">Plot Area (sq.ft) <span class="req">*</span></label>
+                  <input type="number" id="seller-area" class="glass-input" placeholder="e.g., 1500" min="300" required />
+                  <span class="field-error" id="err-seller-area"></span>
+                </div>
+                <div class="form-group">
+                  <label for="seller-price">Expected Total Price (₹) <span class="req">*</span></label>
+                  <input type="number" id="seller-price" class="glass-input" placeholder="e.g., 5250000" min="300000" required />
+                  <span class="field-hint" id="seller-price-words">e.g., 5250000 = ₹52.50 Lakhs</span>
+                  <span class="field-error" id="err-seller-price"></span>
+                </div>
+                <div class="form-group">
+                  <label for="seller-approval">Approval Status <span class="req">*</span></label>
+                  <select id="seller-approval" class="glass-select" required>
+                    <option value="">Select Approval</option>
+                    <option value="CMDA Approved">CMDA Approved</option>
+                    <option value="DTCP Approved">DTCP Approved</option>
+                    <option value="Unapproved">Unapproved / Panchayat</option>
+                  </select>
+                  <span class="field-error" id="err-seller-approval"></span>
+                </div>
+              </div>
+
+              <!-- Document Upload Placeholders -->
+              <div class="upload-section">
+                <div class="upload-header-row">
+                  <span class="upload-title">Upload Revenue &amp; Title Documents <span class="req">*</span></span>
+                  <button type="button" class="chip-action-btn" id="attach-demo-docs">
+                    ⚡ Auto-Attach Sample Docs
+                  </button>
+                </div>
+
+                <div class="upload-grid">
+                  <label class="upload-slot" for="doc-patta" id="slot-doc-patta">
+                    <input type="file" id="doc-patta" accept=".pdf,.jpg,.jpeg,.png" class="sr-only-file" />
+                    <span class="upload-icon" aria-hidden="true">&#128196;</span>
+                    <strong class="upload-doc-title">Patta / Chitta</strong>
+                    <span class="upload-doc-status" id="status-doc-patta">Click to attach</span>
+                  </label>
+
+                  <label class="upload-slot" for="doc-ec" id="slot-doc-ec">
+                    <input type="file" id="doc-ec" accept=".pdf,.jpg,.jpeg,.png" class="sr-only-file" />
+                    <span class="upload-icon" aria-hidden="true">&#128220;</span>
+                    <strong class="upload-doc-title">13-Yr EC Copy</strong>
+                    <span class="upload-doc-status" id="status-doc-ec">Click to attach</span>
+                  </label>
+
+                  <label class="upload-slot" for="doc-deed" id="slot-doc-deed">
+                    <input type="file" id="doc-deed" accept=".pdf,.jpg,.jpeg,.png" class="sr-only-file" />
+                    <span class="upload-icon" aria-hidden="true">&#128737;</span>
+                    <strong class="upload-doc-title">Sale Deed</strong>
+                    <span class="upload-doc-status" id="status-doc-deed">Click to attach</span>
+                  </label>
+                </div>
+                <span class="field-error" id="err-seller-docs"></span>
+              </div>
+
+              <button type="submit" class="button button-accent btn-full">
+                Submit Land for 4-Point Legal Verification &rarr;
+              </button>
+            </form>
+
+            <!-- Confirmation Message -->
+            <div class="submission-confirmation hidden" id="seller-confirmation" role="status" aria-live="polite">
+              <div class="confirm-icon">&#10003;</div>
+              <div>
+                <h4>Land Verification Dossier Registered!</h4>
+                <p id="seller-confirm-message"></p>
+                <div class="confirm-actions-row">
+                  <code class="ref-pill" id="seller-confirm-ref">Ref: D1-VERIFY-2026-8410</code>
+                  <button type="button" class="button button-ghost btn-sm" id="seller-submit-another">
+                    List Another Plot
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 2: DREAM ONE FINANCE (Calculator + 4 Banks + Build Plans)
+         =================================================================== -->
+    <section class="module-block content-section" id="finance" data-video-bg="plans" aria-labelledby="finance-heading">
+      <div class="page-heading">
+        <p class="eyebrow">Module 02 • Single-Branch Sanctions &amp; Advisory Plans</p>
+        <h2 id="finance-heading" class="editorial-h2">Dream One Finance &amp; Plans</h2>
+        <p class="section-lead">
+          Calculate your monthly Plot or Composite Construction EMI, compare 2026 partner bank rates with 1-time branch visits, and choose your Dream One digital supervision plan.
+        </p>
+      </div>
+
+      <!-- Calculator + Advisory Plans Grid (Matches HLPpagefour.html feel) -->
+      <div class="finance-top-grid">
+        <!-- Left: Interactive Loan & EMI Calculator -->
+        <article class="glass-panel calc-card">
+          <div class="card-head-split">
+            <span class="badge-glow">Instant EMI Estimator</span>
+            <span class="online-status-text">● Single-Branch Liaison Desk</span>
+          </div>
+
+          <h3 class="serif-card-title">Interactive Loan &amp; EMI Calculator</h3>
+
+          <!-- Loan Type Pills -->
+          <div class="loan-type-pills" role="radiogroup" aria-label="Select Loan Type">
+            <button type="button" class="loan-type-pill active" data-loan-type="Plot + Construction Composite Loan" data-rate-offset="0" aria-pressed="true">
+              <strong>Plot + Construction Composite</strong>
+              <small>Single EMI • Tax Benefit Eligible</small>
+            </button>
+            <button type="button" class="loan-type-pill" data-loan-type="Plot Purchase Loan" data-rate-offset="0.15" aria-pressed="false">
+              <strong>Plot Purchase Loan</strong>
+              <small>CMDA &amp; DTCP Approved Plots</small>
+            </button>
+            <button type="button" class="loan-type-pill" data-loan-type="Home Construction Loan" data-rate-offset="0" aria-pressed="false">
+              <strong>Home Construction Loan</strong>
+              <small>Stage-by-Stage Disbursement</small>
+            </button>
+          </div>
+
+          <!-- Sliders -->
+          <div class="sliders-stack">
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="loan-amount-slider">Loan Amount (₹10L to ₹2Cr)</label>
+                <output for="loan-amount-slider" id="loan-amount-display" class="slider-val">₹45.00 Lakhs (₹45,00,000)</output>
+              </div>
+              <input type="range" id="loan-amount-slider" min="1000000" max="20000000" step="100000" value="4500000" />
+              <div class="slider-scale">
+                <span>₹10L</span>
+                <span>₹50L</span>
+                <span>₹1Cr</span>
+                <span>₹1.5Cr</span>
+                <span>₹2Cr</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="loan-tenure-slider">Loan Tenure (5 to 30 Years)</label>
+                <output for="loan-tenure-slider" id="loan-tenure-display" class="slider-val">20 Years (240 Months)</output>
+              </div>
+              <input type="range" id="loan-tenure-slider" min="5" max="30" step="1" value="20" />
+              <div class="slider-scale">
+                <span>5 Yrs</span>
+                <span>10 Yrs</span>
+                <span>15 Yrs</span>
+                <span>20 Yrs</span>
+                <span>25 Yrs</span>
+                <span>30 Yrs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rate Benchmark Chips -->
+          <div class="rate-chip-bar">
+            <span class="rate-lbl">Active Rate: <strong id="calc-active-rate">7.20% p.a.</strong> <em id="calc-rate-source">(Bank of Baroda)</em></span>
+            <div class="rate-chips">
+              <button type="button" class="rate-chip active" data-rate="7.20" data-source="Bank of Baroda">7.20% BoB</button>
+              <button type="button" class="rate-chip" data-rate="7.25" data-source="SBI">7.25% SBI</button>
+              <button type="button" class="rate-chip" data-rate="8.15" data-source="HDFC Bank">8.15% HDFC</button>
+              <button type="button" class="rate-chip" data-rate="8.50" data-source="ICICI Bank">8.50% ICICI</button>
+            </div>
+          </div>
+
+          <!-- EMI Result Box -->
+          <div class="emi-output-panel">
+            <div class="emi-main-row">
+              <div>
+                <span class="emi-kicker" id="calc-selected-loan-label">Plot + Construction Composite Loan</span>
+                <span class="emi-sub-lbl">Estimated Monthly EMI</span>
+                <div class="emi-big-figure" id="emi-monthly-output">₹35,431</div>
+                <small id="emi-loan-note">Calculated @ 7.20% p.a. for 20 years</small>
+              </div>
+              <div class="emi-totals-col">
+                <div class="emi-kv">
+                  <span>Principal</span>
+                  <strong id="emi-principal-output">₹45,00,000</strong>
+                </div>
+                <div class="emi-kv">
+                  <span>Total Interest</span>
+                  <strong id="emi-interest-output">₹40,03,372</strong>
+                </div>
+                <div class="emi-kv total">
+                  <span>Total Payable</span>
+                  <strong id="emi-total-output">₹85,03,372</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="emi-split-bar" aria-hidden="true">
+              <div class="emi-bar-principal" id="emi-bar-principal" style="width: 53%;"></div>
+              <div class="emi-bar-interest" id="emi-bar-interest" style="width: 47%;"></div>
+            </div>
+            <div class="emi-legend">
+              <span><i class="dot gold"></i> Principal (<span id="emi-principal-pct">53%</span>)</span>
+              <span><i class="dot emerald"></i> Interest (<span id="emi-interest-pct">47%</span>)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Right: Foundation (Rs 999) & Premium (Rs 1499) Platform Plans from example/pagetwo.html -->
+        <article class="glass-panel platform-plans-card">
+          <div class="card-head-split">
+            <span class="badge-gold">Platform Membership Plans</span>
+            <span class="muted-tag">100% Upfront Clarity</span>
+          </div>
+          <h3 class="serif-card-title">Choose Your Supervision Plan</h3>
+          <p class="muted-copy">Activate your digital home-building bridge alongside your loan &amp; plot journey.</p>
+
+          <div class="dual-plans-stack">
+            <div class="mini-plan-card">
+              <div class="mini-plan-top">
+                <div>
+                  <span class="plan-kicker">BASIC</span>
+                  <h4>Foundation Plan</h4>
+                </div>
+                <div class="plan-price-tag">₹999</div>
+              </div>
+              <ul class="plan-check-list">
+                <li>✓ Interactive 3D Home View</li>
+                <li>✓ The Bridge (Direct Connection with Engineer)</li>
+                <li>✓ "Today at the Jobsite" Live Feeds</li>
+                <li>✓ Stage-by-Stage Payment PDF Updates</li>
+              </ul>
+              <button type="button" class="button button-ghost btn-full select-membership-btn" data-plan-name="Foundation Plan (₹999)">
+                Activate Foundation Plan
+              </button>
+            </div>
+
+            <div class="mini-plan-card premium-plan-card">
+              <div class="mini-plan-top">
+                <div>
+                  <span class="plan-kicker gold">PREMIUM • MOST CHOSEN</span>
+                  <h4>Premium Plan</h4>
+                </div>
+                <div class="plan-price-tag gold">₹1,499</div>
+              </div>
+              <ul class="plan-check-list">
+                <li>✓ Everything in Foundation Plan</li>
+                <li>✓ Sudar AI Daily Call &amp; Email Progress Intimation</li>
+                <li>✓ <strong>Single-Branch Bank Loan Agent Support</strong></li>
+                <li>✓ AI Weekly Spend vs. Work Report + Builder Meet</li>
+                <li>✓ Cloud Backups for Plumbing, Drainage &amp; Electrical Blueprints</li>
+              </ul>
+              <button type="button" class="button button-accent btn-full select-membership-btn" data-plan-name="Premium Plan (₹1,499)">
+                Activate Premium Plan &rarr;
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- 4 Indian Bank Comparison Cards -->
+      <div class="sub-header-row">
+        <div>
+          <h3 class="serif-sub-heading">2026 Partner Bank Sanctions (1-Time Branch Visit)</h3>
+          <p class="muted-copy">Monthly EMIs on every bank card sync automatically with your Loan Amount &amp; Tenure sliders above.</p>
+        </div>
+        <span class="badge-emerald">✓ DigiLocker e-KYC Ready</span>
+      </div>
+
+      <div class="banks-grid" id="banks-grid">
+        <!-- Populated dynamically via app.js -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         MODULE 3: DREAM ONE BUILD (Verified Builders & Track Record)
+         =================================================================== -->
+    <section class="module-block content-section" id="build" data-video-bg="intro" aria-labelledby="build-heading">
+      <div class="page-heading">
+        <p class="eyebrow">Module 03 • Audited Contractors &amp; Turnkey Delivery</p>
+        <h2 id="build-heading" class="editorial-h2">Dream One Build — Verified Builders</h2>
+        <p class="section-lead">
+          Compare TNRERA-registered residential builders across Chennai &amp; Tamil Nadu, inspect past handover records and live ongoing site progress bars, and calculate instant turnkey quotes.
+        </p>
+      </div>
+
+      <!-- Construction Package Spec Strip -->
+      <div class="package-spec-grid">
+        <div class="glass-panel pkg-spec-card">
+          <div class="pkg-top">
+            <span class="badge-glow">BASIC TIER</span>
+            <strong>₹1,950<small>/sq.ft</small></strong>
+          </div>
+          <p>ARS Fe550 Steel • Coromandel Cement • 2×2 Vitrified Tiles • Parryware Sanitaryware</p>
+        </div>
+
+        <div class="glass-panel pkg-spec-card featured-pkg">
+          <div class="pkg-top">
+            <span class="badge-gold">STANDARD TIER • POPULAR</span>
+            <strong>₹2,250<small>/sq.ft</small></strong>
+          </div>
+          <p>JSW Neosteel Fe550D • UltraTech Cement • Ghana Teak Main Door • Jaquar CP Fittings</p>
+        </div>
+
+        <div class="glass-panel pkg-spec-card">
+          <div class="pkg-top">
+            <span class="badge-emerald">PREMIUM TIER</span>
+            <strong>₹2,650<small>/sq.ft</small></strong>
+          </div>
+          <p>TATA Tiscon • Burma Teak • Kajaria Large Format / Italian Marble • Kohler + Solar Ready</p>
+        </div>
+      </div>
+
+      <!-- Builder Filter Bar -->
+      <div class="glass-panel filter-bar-card">
+        <div class="build-filter-grid">
+          <div class="form-group">
+            <label for="filter-builder-package">Construction Package Rate</label>
+            <select id="filter-builder-package" class="glass-select">
+              <option value="all">All Package Tiers</option>
+              <option value="1950">₹1,950/sq.ft Basic Available</option>
+              <option value="2250">₹2,250/sq.ft Standard Available</option>
+              <option value="2650">₹2,650/sq.ft Premium Available</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="filter-builder-location">Location Served in Tamil Nadu</label>
+            <select id="filter-builder-location" class="glass-select">
+              <option value="all">All Tamil Nadu Corridors</option>
+              <option value="OMR - Kelambakkam">OMR - Kelambakkam</option>
+              <option value="Porur">Porur</option>
+              <option value="Tambaram">Tambaram</option>
+              <option value="Avadi">Avadi</option>
+              <option value="Sriperumbudur">Sriperumbudur</option>
+            </select>
+          </div>
+
+          <div class="filter-inline-end">
+            <span class="results-summary" id="builder-results-count">Showing 6 verified builders</span>
+            <button type="button" class="text-action-btn" id="reset-builder-filters">Reset Filters</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Builders Directory Grid -->
+      <div class="builders-grid" id="builders-grid" aria-live="polite">
+        <!-- Populated dynamically via app.js -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EXPERIENCE SUITE A: CURRENT HOME STATUS & ENGINEER BRIDGE
+         (Matches example/htmlpages/CHSpagethree.html)
+         =================================================================== -->
+    <section class="module-block content-section" id="site-status" data-video-bg="intro" aria-labelledby="status-heading">
+      <div class="page-heading">
+        <p class="eyebrow">Live Jobsite &amp; Engineer Bridge</p>
+        <h2 id="status-heading" class="editorial-h2">Current Home Status</h2>
+        <p class="section-lead">
+          Connect directly with your assigned Tamil Nadu Lead Structural Engineer and monitor live site milestones, M25 cube tests, and stage escrow progress.
+        </p>
+      </div>
+
+      <div class="status-portal-grid">
+        <!-- Engineer Connection Card -->
+        <article class="glass-panel">
+          <div id="engineer-connect-form-wrap">
+            <div class="card-head-split">
+              <span class="badge-glow">Engineer Bridge</span>
+              <span class="status-pill-dot" id="eng-status-pill">● Ready to Pair</span>
+            </div>
+            <h3 class="serif-card-title">Connect with Your Lead Engineer</h3>
+            <p class="muted-copy">Enter your assigned ENG Code or click Demo Fill to preview the live connected jobsite bridge.</p>
+
+            <form id="engineer-connect-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="eng-code">Engineer Code</label>
+                  <input type="text" id="eng-code" class="glass-input" value="ENG-TN-408" required />
+                </div>
+                <div class="form-group">
+                  <label for="eng-name">Lead Engineer Name</label>
+                  <input type="text" id="eng-name" class="glass-input" value="Er. Senthil Nathan, M.E. (Struct)" required />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="eng-phone">Direct Site Mobile</label>
+                  <input type="tel" id="eng-phone" class="glass-input" value="+91 98406 77210" required />
+                </div>
+                <div class="form-group">
+                  <label for="eng-email">Official Email</label>
+                  <input type="email" id="eng-email" class="glass-input" value="senthil.eng@dreamone.in" required />
+                </div>
+              </div>
+              <button type="submit" class="button button-accent btn-full">
+                Connect Lead Engineer &amp; Unlock Live Feed &rarr;
+              </button>
+            </form>
+          </div>
+
+          <div id="engineer-connected-card" class="hidden">
+            <div class="card-head-split">
+              <span class="badge-emerald">✓ Lead Structural Engineer</span>
+              <span class="online-status-text">● Live on Jobsite</span>
+            </div>
+
+            <div class="eng-profile-row">
+              <div class="eng-avatar" id="display-eng-initials">SN</div>
+              <div>
+                <h3 class="serif-card-title" id="display-eng-name">Er. Senthil Nathan</h3>
+                <p class="muted-copy"><span id="display-eng-code">ENG-TN-408</span> • TNRERA Structural Inspector</p>
+              </div>
+            </div>
+
+            <div class="eng-contact-boxes">
+              <div class="eng-contact-row">
+                <span>📞 <strong id="display-eng-phone">+91 98406 77210</strong></span>
+                <button type="button" class="chip-action-btn" id="copy-eng-phone">Copy</button>
+              </div>
+              <div class="eng-contact-row">
+                <span>✉️ <strong id="display-eng-email">senthil.eng@dreamone.in</strong></span>
+                <button type="button" class="chip-action-btn" id="copy-eng-email">Copy</button>
+              </div>
+            </div>
+
+            <div class="eng-btn-row">
+              <button type="button" class="button button-solid" id="call-eng-now-btn">📞 Request Instant Callback</button>
+              <button type="button" class="button button-ghost" id="disconnect-eng-btn">Change Engineer</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Live Site Milestone Card -->
+        <article class="glass-panel">
+          <div class="card-head-split">
+            <span class="badge-gold">Today at the Jobsite</span>
+            <span class="muted-tag">Updated 35 mins ago • OMR Plot #214</span>
+          </div>
+          <h3 class="serif-card-title">First Floor Roof Slab &amp; Beam Framing</h3>
+          <p class="muted-copy">Project: <strong>Dakshin Courtyard Villa — Kelambakkam, Chennai</strong></p>
+
+          <div class="site-progress-box">
+            <div class="progress-label-row">
+              <span>Overall Milestone Completion</span>
+              <strong id="live-site-pct">68%</strong>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" style="width: 68%;"></div>
+            </div>
+          </div>
+
+          <ul class="milestone-feed-list">
+            <li class="m-done">
+              <span class="m-dot">✓</span>
+              <div>
+                <strong>Foundation, Plinth &amp; Anti-Termite Soil Shield</strong>
+                <small>Completed • Stage 1 &amp; 2 Escrow Verified</small>
+              </div>
+            </li>
+            <li class="m-active">
+              <span class="m-dot">⏳</span>
+              <div>
+                <strong>M25 Concrete Cube Test (19.6 N/mm² Passed) &amp; Slab Curing</strong>
+                <small>In Progress • 14 Geo-Tagged Photos &amp; Drone Video Logged Today</small>
+              </div>
+            </li>
+            <li class="m-next">
+              <span class="m-dot">○</span>
+              <div>
+                <strong>Brickwork Masonry &amp; Concealed Electrical Conduits</strong>
+                <small>Scheduled Next Week • Zero Cost Overrun</small>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EXPERIENCE SUITE B: SUDAR AI CO-PILOT & SITE REPORT GENERATOR
+         (Matches example/htmlpages/sudar-ai.html & cex.html)
+         =================================================================== -->
+    <section class="module-block content-section" id="sudar-ai" data-video-bg="plans" aria-labelledby="sudar-heading">
+      <div class="page-heading">
+        <p class="eyebrow">&#9889; Autonomous Site Intelligence</p>
+        <h2 id="sudar-heading" class="editorial-h2">Sudar AI Co-Pilot &amp; Audit Reports</h2>
+        <p class="section-lead">
+          Ask Sudar AI about Tamil Nadu Patta/EC rules, CMDA setbacks, cement &amp; steel stock, or generate instant daily and weekly construction audit logs.
+        </p>
+      </div>
+
+      <div class="glass-panel sudar-chat-shell">
+        <div class="sudar-header">
+          <div class="sudar-brand">
+            <div class="sudar-avatar">SA<span class="pulse-beacon"></span></div>
+            <div>
+              <h3>Sudar AI <span class="badge-glow">v2.6 TN Proptech Engine</span></h3>
+              <p class="muted-copy">Trained on TNRERA, CMDA/DTCP Regulations, IS 456 Structural Codes &amp; Live Cost Indices</p>
+            </div>
+          </div>
+          <div class="sudar-presets">
+            <button type="button" class="chip-action-btn" data-sudar-prompt="Generate today's daily jobsite report for Chennai site">📅 Daily Site Log</button>
+            <button type="button" class="chip-action-btn" data-sudar-prompt="Explain CMDA vs DTCP plot approval and 13-year EC check">📜 CMDA vs DTCP Check</button>
+            <button type="button" class="chip-action-btn" data-sudar-prompt="Show weekly budget spent vs steel and cement stock audit">📊 Weekly Budget Audit</button>
+          </div>
+        </div>
+
+        <div class="sudar-messages" id="sudar-messages" role="log" aria-live="polite">
+          <div class="sudar-msg ai">
+            <div class="s-avatar">SA</div>
+            <div class="s-bubble">
+              <p><strong>Vanakkam! I am Sudar AI</strong>, your Dream One Tamil Nadu construction &amp; legal co-pilot.</p>
+              <p>Ask me anything about <strong>Patta/Chitta verification</strong>, <strong>2026 SBI &amp; Bank of Baroda composite loans</strong>, <strong>M25 concrete curing</strong>, or click a quick report chip above!</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="sudar-input-bar" id="sudar-chat-form">
+          <input
+            type="text"
+            id="sudar-input"
+            class="glass-input"
+            placeholder="Ask Sudar AI about plot EC check, composite loan LTV, steel grade, or daily site log..."
+            autocomplete="off"
+          />
+          <button type="submit" class="button button-solid">
+            Send <span aria-hidden="true">&rarr;</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         20 REASONS TO CHOOSE DREAM ONE + HOMEOWNER REVIEWS
+         (Matches example/htmlpages/intro.html & reviews.html)
+         =================================================================== -->
+    <section class="reasons-section content-section" id="why-choose-us" data-video-bg="intro">
+      <header class="page-heading">
+        <p class="eyebrow">Why Choose Us • Verified Homeowner Trust</p>
+        <h2 class="editorial-h2">20 Reasons to Choose Dream One</h2>
+        <p class="section-lead">
+          Everything you need for an extraordinary, legally watertight, and stress-free home-building journey across Tamil Nadu.
+        </p>
+      </header>
+
+      <!-- Homeowner Rating Strip (from example/reviews.html) -->
+      <div class="glass-panel rating-highlight-strip">
+        <div class="big-rating-block">
+          <span class="big-rating-num">4.9</span>
+          <div>
+            <div class="gold-stars">★★★★★</div>
+            <small>480+ Verified Tamil Nadu Families</small>
+          </div>
+        </div>
+        <div class="rating-pillars">
+          <div class="r-pill"><span>Legal Title Clarity</span><strong>5.0 ★</strong></div>
+          <div class="r-pill"><span>1-Visit Loan Desk</span><strong>4.9 ★</strong></div>
+          <div class="r-pill"><span>On-Time Handover</span><strong>4.8 ★</strong></div>
+          <div class="r-pill"><span>IS 456 Structural QC</span><strong>4.9 ★</strong></div>
+        </div>
+      </div>
+
+      <div class="reasons-grid" id="reasons-grid">
+        <!-- Populated cleanly via app.js with all 20 signature reasons -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-footer">
+      <div class="footer-top">
+        <div>
+          <span class="brand">DREAM <span>ONE</span></span>
+          <p class="muted-copy">
+            TNRERA Reg: TN/29/Agent/0892/2026 • #148 Rajiv Gandhi Salai (OMR), Thoraipakkam, Chennai – 600097.
+          </p>
+        </div>
+        <div class="footer-cta-btns">
+          <button type="button" class="button button-accent" data-open-consultation>Book Free Consultation</button>
+          <a href="#home" class="button button-ghost">&uarr; Back to Top</a>
+        </div>
+      </div>
+      <div class="footer-bottom-line">
+        <span>&copy; 2026 Dream One Proptech Technologies. All rights reserved.</span>
+        <span>Chennai • OMR • Porur • Tambaram • Avadi • Sriperumbudur</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       MODAL 1: PLOT LEGAL VERIFICATION REPORT + SCHEDULE SITE VISIT
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="verification-modal" role="dialog" aria-modal="true" aria-labelledby="verify-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="badge-emerald">✓ DREAM ONE 4-POINT LEGAL DOSSIER</span>
+          <h3 id="verify-modal-title" class="serif-modal-title">Plot Verification Report</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="verification-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="verification-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL / DRAWER 2: SINGLE-BRANCH LOAN APPLICATION & DIGILOCKER KYC
+       ===================================================================== -->
+  <div class="modal-backdrop drawer-backdrop hidden" id="loan-drawer-modal" role="dialog" aria-modal="true" aria-labelledby="loan-drawer-title">
+    <div class="drawer-panel">
+      <div class="modal-header">
+        <div>
+          <span class="badge-gold">SINGLE-BRANCH SANCTION DESK</span>
+          <h3 id="loan-drawer-title" class="serif-modal-title">Apply for Home / Plot Loan</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="loan-drawer-modal" aria-label="Close drawer">&times;</button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="selected-bank-banner" id="drawer-bank-summary"></div>
+
+        <form id="loan-application-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="loan-applicant-name">Applicant Name (as per PAN) <span class="req">*</span></label>
+              <input type="text" id="loan-applicant-name" class="glass-input" placeholder="e.g., Priya Narayanan" required />
+              <span class="field-error" id="err-loan-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="loan-applicant-phone">Mobile Number (+91) <span class="req">*</span></label>
+              <input type="tel" id="loan-applicant-phone" class="glass-input" placeholder="e.g., 98409 87654" maxlength="10" required />
+              <span class="field-error" id="err-loan-phone"></span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="loan-monthly-income">Net Monthly Income (₹) <span class="req">*</span></label>
+              <input type="number" id="loan-monthly-income" class="glass-input" value="110000" min="20000" step="5000" required />
+              <div class="preset-mini-row">
+                <button type="button" class="mini-chip" data-income-preset="65000">₹65K</button>
+                <button type="button" class="mini-chip" data-income-preset="110000">₹1.1L</button>
+                <button type="button" class="mini-chip" data-income-preset="175000">₹1.75L</button>
+                <button type="button" class="mini-chip" data-income-preset="250000">₹2.5L</button>
+              </div>
+              <span class="field-error" id="err-loan-income"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="loan-employment-type">Employment Type</label>
+              <select id="loan-employment-type" class="glass-select">
+                <option value="Salaried">Salaried (IT / Corp / Govt)</option>
+                <option value="Self-Employed">Self-Employed / Business</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Simulated DigiLocker KYC Toggle -->
+          <div class="digilocker-box" id="digilocker-card">
+            <div class="digilocker-row">
+              <div>
+                <div class="digi-title-line">
+                  <strong>Verify KYC via DigiLocker</strong>
+                  <span class="digi-pill">Govt. e-KYC</span>
+                </div>
+                <p id="digilocker-status-text">Toggle to simulate paperless Aadhaar + PAN CKYC verification.</p>
+              </div>
+              <label class="toggle-switch" aria-label="Verify KYC via DigiLocker">
+                <input type="checkbox" id="digilocker-toggle" />
+                <span class="toggle-slider"></span>
+              </label>
+            </div>
+            <div class="digi-verified-banner hidden" id="digilocker-verified-pill">
+              ✓ CKYC Verified: Aadhaar &amp; PAN Linked • Simulated CIBIL 786
+            </div>
+          </div>
+
+          <!-- Instant Eligibility Summary -->
+          <div class="eligibility-box" id="eligibility-summary-card" aria-live="polite"></div>
+
+          <button type="submit" class="button button-accent btn-full">
+            Submit Single-Branch Loan Application &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: INSPECT BUILDER HISTORY, ONGOING SITES & TURNKEY QUOTE
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="builder-modal" role="dialog" aria-modal="true" aria-labelledby="builder-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="badge-emerald" id="builder-modal-rera">TNRERA VERIFIED BUILDER</span>
+          <h3 id="builder-modal-title" class="serif-modal-title">Builder Portfolio</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="builder-modal" aria-label="Close builder modal">&times;</button>
+      </div>
+      <div class="modal-body" id="builder-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 4: BOOK FREE CONSULTATION
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="consult-modal-title">
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <span class="badge-gold">FREE 1-ON-1 EXPERT ADVISORY</span>
+          <h3 id="consult-modal-title" class="serif-modal-title">Book Free Consultation</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="consultation-modal" aria-label="Close consultation modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-copy" style="margin-bottom: 18px;">
+          Speak with a Tamil Nadu Legal Plot Specialist, Single-Branch Loan Officer, or Lead Structural Engineer (English / தமிழ்).
+        </p>
+        <form id="consultation-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="consult-name">Full Name <span class="req">*</span></label>
+              <input type="text" id="consult-name" class="glass-input" placeholder="e.g., Vigneshwaran R" required />
+              <span class="field-error" id="err-consult-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="consult-phone">Mobile Number (+91) <span class="req">*</span></label>
+              <input type="tel" id="consult-phone" class="glass-input" placeholder="e.g., 98840 11223" maxlength="10" required />
+              <span class="field-error" id="err-consult-phone"></span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="consult-interest">Advisory Focus</label>
+              <select id="consult-interest" class="glass-select">
+                <option value="End-to-End (Plot + Loan + Build)">End-to-End (Plot + Loan + Build)</option>
+                <option value="Buy CMDA / DTCP Verified Plot">Buy CMDA / DTCP Verified Plot</option>
+                <option value="Composite / Plot Loan Sanction">Composite / Plot Loan Sanction</option>
+                <option value="Turnkey Home Construction">Turnkey Home Construction</option>
+                <option value="List My Land for Verification">List My Land for Verification</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="consult-corridor">Preferred Corridor</label>
+              <select id="consult-corridor" class="glass-select">
+                <option value="OMR - Kelambakkam">OMR - Kelambakkam</option>
+                <option value="Porur & West Chennai">Porur &amp; West Chennai</option>
+                <option value="Tambaram & GST Road">Tambaram &amp; GST Road</option>
+                <option value="Avadi & North-West">Avadi &amp; North-West</option>
+                <option value="Sriperumbudur & Oragadam">Sriperumbudur &amp; Oragadam</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="consult-language">Language Preference</label>
+              <select id="consult-language" class="glass-select">
+                <option value="English & Tamil">Bilingual (English / தமிழ்)</option>
+                <option value="Tamil">தமிழ் (Tamil)</option>
+                <option value="English">English</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="consult-slot">Preferred Callback Slot</label>
+              <select id="consult-slot" class="glass-select">
+                <option value="Morning (10:00 AM - 1:00 PM)">Morning (10:00 AM – 1:00 PM)</option>
+                <option value="Afternoon (2:00 PM - 5:00 PM)">Afternoon (2:00 PM – 5:00 PM)</option>
+                <option value="Evening (5:30 PM - 8:00 PM)">Evening (5:30 PM – 8:00 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="button button-accent btn-full">
+            Confirm Free Consultation &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 5: ACCOUNT LOGIN / CREATE ACCOUNT / PROFILE (Matches example auth)
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog modal-md">
+      <div class="modal-header">
+        <div>
+          <span class="badge-glow">DREAM ONE MEMBER PORTAL</span>
+          <h3 id="auth-modal-title" class="serif-modal-title">Sign In to Your Journey</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="auth-modal" aria-label="Close account modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-tabs" style="margin-bottom: 18px;">
+          <button type="button" class="modal-tab-btn active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="modal-tab-btn" data-auth-tab="signup">Create Account</button>
+        </div>
+
+        <form id="auth-account-form" novalidate>
+          <div class="form-group" id="auth-name-group" style="margin-bottom: 14px;">
+            <label for="auth-fullname">Full Name <span class="req">*</span></label>
+            <input type="text" id="auth-fullname" class="glass-input" placeholder="e.g., Arjun Krishnamurthy" />
+            <span class="field-error" id="err-auth-name"></span>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 14px;">
+            <label for="auth-email">Email Address <span class="req">*</span></label>
+            <input type="email" id="auth-email" class="glass-input" placeholder="name@dreamone.in" required />
+            <span class="field-error" id="err-auth-email"></span>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 18px;">
+            <label for="auth-project">Dream Home Project / Corridor</label>
+            <input type="text" id="auth-project" class="glass-input" placeholder="e.g., OMR Kelambakkam Duplex Villa" value="OMR Villa Plot #214" />
+          </div>
+
+          <button type="submit" class="button button-solid btn-full" id="auth-submit-btn">
+            Continue to Dashboard &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
